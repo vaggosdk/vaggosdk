@@ -18,6 +18,6 @@ Software Engineer @ EY
 
 ## Interested in
 
-Backend Engineering
-Enterprise Applications
-System Design
+- Backend Engineering
+- Enterprise Applications
+- System Design
