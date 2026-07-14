@@ -21,3 +21,5 @@ Software Engineer @ EY
 - Backend Engineering
 - Enterprise Applications
 - System Design
+
+Building scalable backend applications while continuously expanding my software engineering skills and experimenting.
